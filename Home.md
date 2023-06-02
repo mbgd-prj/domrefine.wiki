@@ -4,7 +4,7 @@
 https://github.com/mbgd-prj/domrefine/releases で最新のバージョンを確認する。
 
 ### インストール
-特定のバージョンを、特定のディレクトリにインストールして、使えるようにしたい場合：
+特定のバージョンを、特定のディレクトリにインストールする場合：
 ```
 $ cd /home/chiba/work/mbgd/
 $ curl -LO https://github.com/mbgd-prj/domrefine/archive/refs/tags/v1.9.0.tar.gz
