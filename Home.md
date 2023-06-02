@@ -23,7 +23,7 @@ $ ln -s /db/project/MBGD/database.work/pangenome/mbgd_2022-01/species_big
 $ mkdir species_big_tax1280
 $ cd species_big_tax1280
 
-$ ~/work/mbgd/domrefine-1.9.0/domrefine -c ~/scratch/cache -p famsa -n 100 -Q local -BatONsR -I ../species_big/tax1280.diamond.hom -P ../species_big/tax1280.preclust ../species_big/tax1280.diamond.o0x ~/work/mbgd/species_big/tax1280_cdhit_98as98.fa &
+$ ~/work/mbgd/domrefine-1.9.0/domrefine -c /scratch/chiba/cache -p famsa -n 100 -Q local -BatONsR -I ../species_big/tax1280.diamond.hom -P ../species_big/tax1280.preclust ../species_big/tax1280.diamond.o0x ~/work/mbgd/species_big/tax1280_cdhit_98as98.fa &
 ```
 
 投げた各ジョブの中からもデータファイルを見に行ったりするため、絶対パス指定しないとエラーになる箇所があります。
@@ -36,8 +36,8 @@ domrefineスクリプトへのパスも、やりようによってはややこ�
 入力ファイルとして ../species_big/tax1280.diamond.o0x を指定しています。（これは相対パスでも動いてくれます.最初に中身をコピーしてカレントに置くため.)
 o0かo11かdclstか等、suffixを見てフォーマットを判断しようとしますが、o0xは知らないので、デフォルトのo0として判断されます。
 
-* `[-c ~/scratch/cache]` を省略すると、デフォルトで、作業ディレクトリ (上の例では ~/work/mbgd/species_big/cache/) にキャッシュが保存されます。
-上の例だと cache/ は500MB程度でしたが、対象生物種セットによってはTBレベルになることもあり、このところなるべく ~/scratch/ 以下を使うようにしていました。
+* `[-c /scratch/chiba/cache]` を省略すると、デフォルトで、作業ディレクトリ (上の例では ~/work/mbgd/species_big/cache/) にキャッシュが保存されます。
+上の例だと cache/ は500MB程度でしたが、対象生物種セットによってはTBレベルになることもあり、このところなるべく /scratch/ 以下を使うようにしていました。
 
 * `-p famsa` でFAMSAが使われます。デフォルトではClustal Omegaです。
 
