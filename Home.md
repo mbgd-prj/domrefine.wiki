@@ -4,13 +4,13 @@
 https://github.com/mbgd-prj/domrefine/releases で最新のバージョンを確認する。
 
 ### インストール
-特定のバージョンを、特定のディレクトリにインストールする場合：
+特定のバージョンをインストールする場合：
 ```
 $ cd /home/chiba/work/mbgd/
 $ curl -LO https://github.com/mbgd-prj/domrefine/archive/refs/tags/v1.9.0.tar.gz
 $ tar zxvf v1.9.0.tar.gz
 ```
-* この場合、エントリーポイントとなるスクリプトは、`/home/chiba/work/mbgd/domrefine-1.9.0/domrefine/` です。
+* この場合、エントリーポイントとなるスクリプトは、`/home/chiba/work/mbgd/domrefine-1.9.0/domrefine` です。
 
 ### 入力準備
 ```
