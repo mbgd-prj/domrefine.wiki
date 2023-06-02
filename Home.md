@@ -22,6 +22,7 @@ $ ln -s /db/project/MBGD/database.work/pangenome/mbgd_2022-01/species_big
 # Prepare working directory
 $ mkdir species_big_tax1280
 $ cd species_big_tax1280
+
 $ ~/work/mbgd/domrefine-1.9.0/domrefine -c ~/scratch/cache -p famsa -n 100 -Q local -BatONsR -I ../species_big/tax1280.diamond.hom -P ../species_big/tax1280.preclust ../species_big/tax1280.diamond.o0x ~/work/mbgd/species_big/tax1280_cdhit_98as98.fa &
 ```
 
