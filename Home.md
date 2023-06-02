@@ -19,7 +19,7 @@ $ cd /home/chiba/work/mbgd/
 # Prepare input
 $ ln -s /db/project/MBGD/database.work/pangenome/mbgd_2022-01/species_big
 
-# Prepare working directory
+# Make working directory
 $ mkdir species_big_tax1280
 $ cd species_big_tax1280
 
