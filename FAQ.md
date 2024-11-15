@@ -7,3 +7,7 @@ $ a.install libdbi-perl
 ```
 $ export HOSTNAME=$HOST
 ```
+or
+```
+$ export HOSTNAME=$(hostname)
+```
